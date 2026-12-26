@@ -11,4 +11,4 @@
 - выбор пиццы
 
 ![мое фото](https://github.com/alinchik591.png)
-![ссылка на мой профиль](https://github.com/alinchik591)
+![ссылка на мой профиль](https://github.com/alinchik591 )
